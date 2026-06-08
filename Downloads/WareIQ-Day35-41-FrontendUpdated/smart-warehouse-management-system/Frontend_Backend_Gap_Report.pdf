@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 4133 >>
+stream
+BT /F2 18 Tf 52 790.00 Td (Frontend Development Still Needed According To Backend) Tj ET
+BT /F1 10.5 Tf 52 764.00 Td (Project: smart-warehouse-management-system) Tj ET
+BT /F1 10.5 Tf 52 749.00 Td (Generated: 13/05/2026 21:37) Tj ET
+BT /F1 10.5 Tf 52 734.00 Td (Scope: compares Django/FastAPI/realtime backend capabilities with the current React frontend) Tj ET
+BT /F1 10.5 Tf 52 719.00 Td (wiring.) Tj ET
+BT /F2 13 Tf 52 694.00 Td (Already Connected In Frontend) Tj ET
+BT /F1 10.5 Tf 52 674.00 Td (- Authentication: login, register, token refresh.) Tj ET
+BT /F1 10.5 Tf 52 659.00 Td (- Inventory/products: list, create, update, delete.) Tj ET
+BT /F1 10.5 Tf 52 644.00 Td (- Barcode: lookup, receive stock, pick confirmation.) Tj ET
+BT /F1 10.5 Tf 52 629.00 Td (- Orders: list, basic create, status update.) Tj ET
+BT /F1 10.5 Tf 52 614.00 Td (- Reports: CSV export for stock valuation, purchase orders, and invoices.) Tj ET
+BT /F1 10.5 Tf 52 599.00 Td (- Dashboard: KPIs computed from products and orders APIs.) Tj ET
+BT /F2 13 Tf 52 576.00 Td (High Priority Missing Frontend Modules) Tj ET
+BT /F1 10.5 Tf 52 556.00 Td (- Supplier management: list/create/update suppliers and supplier performance dashboard.) Tj ET
+BT /F1 10.5 Tf 52 541.00 Td (- Purchase orders: list/detail/create/edit, approve purchase orders, generate reorder POs.) Tj ET
+BT /F1 10.5 Tf 52 526.00 Td (- Invoices: invoice list/detail, status handling, invoice document access.) Tj ET
+BT /F1 10.5 Tf 52 511.00 Td (- Dispatch records: list/detail dispatch records and connect carrier/tracking/destination) Tj ET
+BT /F1 10.5 Tf 52 496.00 Td (fields.) Tj ET
+BT /F1 10.5 Tf 52 481.00 Td (- Returns: return record creation, inspection, clearance, restock/reject workflow.) Tj ET
+BT /F1 10.5 Tf 52 466.00 Td (- Cycle counts: create tasks, scan counted products, complete tasks, show discrepancies.) Tj ET
+BT /F1 10.5 Tf 52 451.00 Td (- Stock logs: stock movement/audit history screen for IN, OUT, MOVE, SCAN_PICK, ADJUST.) Tj ET
+BT /F2 13 Tf 52 428.00 Td (Smart Warehouse / Analytics Gaps) Tj ET
+BT /F1 10.5 Tf 52 408.00 Td (- Demand forecast page using /api/forecast/demand/.) Tj ET
+BT /F1 10.5 Tf 52 393.00 Td (- Stockout calendar page using /api/forecast/stockout-calendar/.) Tj ET
+BT /F1 10.5 Tf 52 378.00 Td (- Dead stock report using /api/inventory/dead-stock/.) Tj ET
+BT /F1 10.5 Tf 52 363.00 Td (- Order batching and optimized pick-run UI using /api/orders/batches/.) Tj ET
+BT /F1 10.5 Tf 52 348.00 Td (- Order picklist route view using /api/orders/<id>/picklist/.) Tj ET
+BT /F1 10.5 Tf 52 333.00 Td (- Bin suggestion workflow using /api/products/<id>/bin-suggestion/.) Tj ET
+BT /F1 10.5 Tf 52 318.00 Td (- Move-bin action using /api/products/<id>/move-bin/.) Tj ET
+BT /F2 13 Tf 52 295.00 Td (IoT And Realtime Gaps) Tj ET
+BT /F1 10.5 Tf 52 275.00 Td (- FastAPI IoT dashboard for recent sensor logs from /iot/sensor/recent/.) Tj ET
+BT /F1 10.5 Tf 52 260.00 Td (- Sensor alert panel for breaches from temperature, humidity, weight, and motion readings.) Tj ET
+BT /F1 10.5 Tf 52 245.00 Td (- Realtime server integration: frontend currently does not consume socket.io alert events) Tj ET
+BT /F1 10.5 Tf 52 230.00 Td (from port 5000.) Tj ET
+BT /F1 10.5 Tf 52 215.00 Td (- Notification bell should be wired to backend/realtime events instead of being visual only.) Tj ET
+BT /F2 13 Tf 52 192.00 Td (Partial Frontend Work To Finish) Tj ET
+BT /F1 10.5 Tf 52 172.00 Td (- Product form should expose barcode, bin location, zone, aisle, row, reorder level, unit) Tj ET
+BT /F1 10.5 Tf 52 157.00 Td (price, expiry date, and supplier.) Tj ET
+BT /F1 10.5 Tf 52 142.00 Td (- Order creation should build a real pick_list with selected products and quantities instead) Tj ET
+BT /F1 10.5 Tf 52 127.00 Td (of sending an empty list.) Tj ET
+BT /F1 10.5 Tf 52 112.00 Td (- Dispatch update should call dispatch records or /api/dispatch/ so carrier, tracking) Tj ET
+BT /F1 10.5 Tf 52 97.00 Td (number, destination, tax, invoice, and dispatch slip are persisted.) Tj ET
+BT /F1 10.5 Tf 52 82.00 Td (- Reports page should evolve from CSV downloads into full pages for invoices, purchase) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 1265 >>
+stream
+BT /F1 10.5 Tf 52 790.00 Td (orders, forecasts, dead stock, and supplier performance.) Tj ET
+BT /F1 10.5 Tf 52 775.00 Td (- Settings route is currently only a placeholder and needs real configuration/admin features) Tj ET
+BT /F1 10.5 Tf 52 760.00 Td (if required.) Tj ET
+BT /F1 10.5 Tf 52 745.00 Td (- Old frontend/features/scanner flows and pages/Analytics dashboard are unused; remove,) Tj ET
+BT /F1 10.5 Tf 52 730.00 Td (route, or refactor them.) Tj ET
+BT /F2 13 Tf 52 707.00 Td (Recommended Implementation Order) Tj ET
+BT /F1 10.5 Tf 52 687.00 Td (1. Complete product form fields and supplier selector.) Tj ET
+BT /F1 10.5 Tf 52 672.00 Td (2. Build supplier and purchase-order modules, including reorder generation and approval.) Tj ET
+BT /F1 10.5 Tf 52 657.00 Td (3. Build real order item picker and picklist route view.) Tj ET
+BT /F1 10.5 Tf 52 642.00 Td (4. Connect dispatch confirmation, dispatch records, invoices, and tracking.) Tj ET
+BT /F1 10.5 Tf 52 627.00 Td (5. Add returns, cycle counts, and stock logs for warehouse operations.) Tj ET
+BT /F1 10.5 Tf 52 612.00 Td (6. Add forecast, stockout calendar, dead stock, and supplier performance analytics.) Tj ET
+BT /F1 10.5 Tf 52 597.00 Td (7. Add IoT/realtime alerts and wire the notification bell.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [5 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000004339 00000 n 
+0000005656 00000 n 
+0000005792 00000 n 
+0000005928 00000 n 
+0000005991 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+6040
+%%EOF
